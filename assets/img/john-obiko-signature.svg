@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 180" width="620" height="180">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap');
+      .sig-text {
+        font-family: 'Great Vibes', 'Caveat', 'Segoe Script', cursive;
+        font-size: 96px;
+        fill: #d9fd17;
+        font-weight: 400;
+        letter-spacing: 0.02em;
+      }
+      .sig-path {
+        stroke: #d9fd17;
+        stroke-width: 3.8;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+      .sig-path-thin {
+        stroke: #d9fd17;
+        stroke-width: 2.4;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+        opacity: 0.85;
+      }
+    </style>
+    <filter id="sig-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#sig-glow)">
+    <!-- Name in elegant cursive script -->
+    <text x="24" y="105" class="sig-text">John Obiko</text>
+
+    <!-- Artistic signature flourish underline swoosh with loop -->
+    <path d="M 18 135 C 120 155, 260 148, 410 128 C 470 120, 520 112, 560 98 C 585 89, 595 105, 575 125 C 550 148, 480 158, 430 162" class="sig-path" />
+    <path d="M 430 162 C 390 165, 340 164, 300 160" class="sig-path-thin" />
+  </g>
+</svg>
